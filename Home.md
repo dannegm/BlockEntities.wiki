@@ -1,6 +1,6 @@
 For additional information on the plugin, please refer to the following entries in the Wiki:
 
-- Block Configuration
+- [Block Configuration](https://github.com/dannegm/BlockEntities/wiki/Block-Configuration)
 - How to create a texture pack
 - Commands and Permissions
 
