@@ -88,11 +88,47 @@ Let's explain this:
 
 ## Register new block
 
-## Creating zip file
+In order to assign your new texture to our **BlockEnity**, you will need to modify the `assets/minecraft/models/item/stone.json` file. Into the content of thi file will found something like this:
+
+```json
+{
+    "parent": "minecraft:block/stone",
+    "overrides": [
+        ...
+    ]
+}
+
+```
+
+Into the `overrides` array will need to append the following code in order to register you new block in the texture pack
+
+```
+{
+    "predicate": {
+        "custom_model_data": 1000
+    },
+    "model": "blockentities:item/myblock"
+}
+```
+
+Let's review this:
+
+- `"custom_model_data": 1000` is the value that will allow us to assign the texture to our custom block, this should match with the `plugins/BlockEntities/config.yml` file. You can find more information about that in [Block Configuration](https://github.com/dannegm/BlockEntities/wiki/Block-Configuration) section.
+- `"model": "blockentities:item/myblock"` is the path to our `myblock.json` file, where `blockentities:` is the folder namespace and `item/myblock` is path to the `json` file.
+
+**Note:** You will need to make sure that `custom_model_data` value should be unique
 
 ## Hosting texturepack
 
+Once you hace your texturepack ready, will need to compress in a zip and upload to some hosting, I'd recommend you to use [MCPacks](https://mc-packs.net/download/c86a8b892a6add28a3a449fb493ad166f7e07235) that is free and easy to use.
+
 ## Configure your server
 
+You will need to open your `server.properties` file and modify the follwing two lines that **MCPack** provided to you
 
-[Download Sample TexturePack](https://github.com/dannegm/BlockEntities/raw/main/assets/texturepack/BlockEntitiesTexturePack.zip)
+```properties
+resource-pack=<url of your texturepack>
+resource-pack-sha1=<hashcode of your texturepack>
+```
+
+You can also may find the sample texture pack of this plugin here: [Download Sample TexturePack](https://github.com/dannegm/BlockEntities/raw/main/assets/texturepack/BlockEntitiesTexturePack.zip)
