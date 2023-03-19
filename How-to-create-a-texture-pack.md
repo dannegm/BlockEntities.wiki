@@ -1,4 +1,4 @@
-## HOW TO SETUP
+## How to setup
 
 In order to set up your texture pack, you can use the sample structure from this repo
 https://github.com/dannegm/BlockEntities/tree/main/assets/texturepack
@@ -23,7 +23,7 @@ As you can see, you will need the following scructure
 
 As you can notice, there is a `stone.json` file, this will be the block that we going to work with it in order to create our custom block. This is because, we are going to add the `custom_model_data` field to this block.
 
-## CREATING NEW BLOCK
+## Creating new block
 
 As previous step, you will need to create a texture of 16x16 pixels that will be the appareance of your block. Save this texture inside the `assets/blockentities/textures/block` folder. ex:
 
@@ -86,13 +86,13 @@ Let's explain this:
 
 > If you have some more experience creating textures or using [BlockBench](https://www.blockbench.net/), you can try to creating more complex and amazing things 😄 
 
-## REGISTER NEW BLOCK
+## Register new block
 
-## CREATING ZIP FILE
+## Creating zip file
 
-## HOSTING TEXTUREPACK
+## Hosting texturepack
 
-## CONFIGURE YOUR SERVER
+## Configure your server
 
 
 [Download Sample TexturePack](https://github.com/dannegm/BlockEntities/raw/main/assets/texturepack/BlockEntitiesTexturePack.zip)
